@@ -25,7 +25,7 @@ export default function Hero() {
             <span className="photo-tape" aria-hidden="true" />
             <div className="hero-photo-image">
               <div className="hero-photo-crop">
-                <Image src="/images/portraits/austyn-nguyen-campus.png" alt="Austyn Nguyen smiling on the University of Michigan campus" fill preload quality={95} sizes="(max-width: 767px) min(372px, calc(98vw - 77px)), 448px" />
+                <Image src="/images/portraits/austyn-nguyen-graduation.jpg" alt="Austyn Nguyen in graduation regalia on the University of Michigan campus" fill preload quality={95} sizes="(max-width: 767px) min(704px, 186vw), 838px" />
               </div>
             </div>
             <figcaption>Equal parts curious &amp; creative. <span aria-hidden="true"><DecorativeMark kind="smile" /></span></figcaption>

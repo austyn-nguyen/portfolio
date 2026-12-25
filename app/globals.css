@@ -498,7 +498,7 @@ a:focus-visible, button:focus-visible {
 .hero-photo { position: relative; margin: 0; padding: 12px 12px 0; border: 1px solid var(--border); background: var(--surface); border-radius: 5px; transform: rotate(4deg); transform-origin: 50% 0; box-shadow: 8px 14px 0 color-mix(in srgb, var(--foreground) 6%, transparent); }
 .hero-photo-image { height: 390px; position: relative; overflow: hidden; border-radius: 3px; }
 /* Frame the closer crop at its rendered size so the browser rasterizes it sharply. */
-.hero-photo-crop { position: absolute; inset: -9%; }
+.hero-photo-crop { position: absolute; inset: -65% -55% -59% -69%; }
 .hero-photo-image img { object-fit: cover; object-position: 50% 52%; }
 .hero-photo figcaption { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 16px 7px 18px; font-size: 17px; }
 .hero-photo figcaption span { font-size: 26px; color: var(--accent); }
