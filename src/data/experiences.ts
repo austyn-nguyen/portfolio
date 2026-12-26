@@ -101,18 +101,18 @@ export const experiences: Experience[] = [
       {
         title: "Student Consultant, AI & Economic Research Analyst",
         date: "Jan 2026 – Apr 2026",
-        highlight: "Built an AI proof of concept that brought healthcare policy analysis from weeks to hours.",
+        highlight: "Helped automate economic reports for Ohio and Michigan and benchmarked the model against published studies.",
         description: [
-          "Designed and implemented an agentic AI system to automate economic impact analysis for state healthcare legislation, transforming a manual research process into a scalable, high-speed pipeline.",
-          "Managed client relations and synthesized qualitative insights from legislative and academic experts to shape product requirements and validate the system's economic models.",
+          "Mapped how population, coverage and spending data feed into the baseline cost model for state single-payer proposals.",
+          "Gathered requirements from policymakers, advocates, clinicians and economists and reviewed progress weekly with the client.",
         ],
         projects: [
           {
             title: "Agentic AI Workflow for Economic Impact Analysis",
             bullets: [
-              "Architected an end-to-end agentic AI system that autonomously researches and drafts economic impact analyses for 16 concurrent state healthcare bills, entirely replacing a time-intensive, manual process.",
-              "Delivered a proof-of-concept compressing analysis timelines from weeks to hours; co-authored a research paper on LLM-driven economic analysis validating technical feasibility with IHPI faculty and opening policy access at scale.",
-              "Facilitated weekly client check-ins and conducted primary research by interviewing 4 key stakeholder groups—including Representative Rheingans, Michigan4SinglePayer advocates, medical experts, and pioneer healthcare economist Gerald Friedman.",
+              "Helped build a seven-stage workflow using Python and n8n for analysis and the Gemini API for report drafting.",
+              "Co-authored a course paper documenting the four-state audit. Of 496 baseline inputs, 261 were verified directly against published studies.",
+              "Compared Ohio results with a published study. Net spending was within 0.5% of its estimate, while gross savings differed by 20.5% due to different assumptions about administrative costs.",
             ],
           },
         ],

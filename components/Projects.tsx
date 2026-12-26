@@ -13,6 +13,7 @@ interface ProjectsProps {
 
 function ProjectLinks({ project }: { project: Project }) {
   const links = [
+    { label: "View work sample (PDF)", href: project.sampleLink },
     { label: "Visit live page", href: project.liveLink },
     { label: "View presentation", href: project.driveLink },
     { label: "GitHub", href: project.githubLink },
@@ -81,7 +82,15 @@ export default function Projects({ onToggle }: ProjectsProps) {
       <div className="more-projects">{more.map((project) => (
         <article key={project.title} className="compact-project">
           <button className="compact-project-image" onClick={() => openProject(project)} aria-label={`Read about ${project.title}`}><Image src={project.image} alt={project.title} fill sizes="(max-width: 767px) 90vw, 350px" /></button>
-          <div className="compact-project-copy"><p className="project-kicker">{project.affiliation}</p><h4><button onClick={() => openProject(project)}>{project.title}</button></h4><p>{project.description}</p><button className="project-read" onClick={() => openProject(project)}>Take a look <ArrowUpRight className="link-arrow" size={16} aria-hidden="true" /></button></div>
+          <div className="compact-project-copy"><p className="project-kicker">{project.affiliation}</p><h4><button onClick={() => openProject(project)}>{project.title}</button></h4><p>{project.description}</p>
+            {project.sampleLink ? (
+              <a className="project-read" href={project.sampleLink} target="_blank" rel="noopener noreferrer">
+                View work sample (PDF) <ArrowUpRight className="link-arrow" size={16} aria-hidden="true" />
+              </a>
+            ) : (
+              <button className="project-read" onClick={() => openProject(project)}>Take a look <ArrowUpRight className="link-arrow" size={16} aria-hidden="true" /></button>
+            )}
+          </div>
         </article>
       ))}</div>
 

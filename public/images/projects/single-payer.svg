@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+  <title id="title">Ohio spending after reform in billions of dollars. Published estimate 114.0, model estimate 114.5.</title>
+  <rect width="720" height="400" rx="18" fill="#103e40"/>
+  <g font-family="Arial, sans-serif" fill="#fffbee">
+    <text x="42" y="52" font-size="19" letter-spacing="3" fill="#a4e2c8">OHIO  /  SINGLE-PAYER STUDY</text>
+    <text x="40" y="112" font-family="Georgia, serif" font-size="46">Spending after reform</text>
+    <g font-size="26">
+      <text x="42" y="177">Published estimate</text>
+      <text x="42" y="278">Our model</text>
+      <g text-anchor="end" font-weight="bold">
+        <text x="678" y="177">$114.0B</text>
+        <text x="678" y="278">$114.5B</text>
+      </g>
+    </g>
+    <rect x="42" y="194" width="604.2" height="22" rx="4" fill="#a4e2c8"/>
+    <rect x="42" y="295" width="607" height="22" rx="4" fill="#ffd084"/>
+    <text x="42" y="368" font-size="20" fill="#d1e4de">Compared with Friedman (2018) · 0.5% difference</text>
+  </g>
+</svg>

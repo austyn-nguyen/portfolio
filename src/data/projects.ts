@@ -6,6 +6,7 @@ export interface Project {
   longDescription: string;
   tags: string[];
   link: string;
+  sampleLink?: string;
   driveLink?: string;
   githubLink?: string;
   devpostLink?: string;
@@ -30,6 +31,19 @@ export const projects: Project[] = [
     featured: true,
     role: "Help Center page lead · Feature UAT lead",
     outcome: "Launched Help Center page · 125+ test cases · 20 associate testers",
+  },
+  {
+    title: "Modeling single-payer healthcare costs",
+    affiliation: "Kite & Key Partners",
+    date: "Jan 2026 – Apr 2026",
+    description:
+      "Our team built a workflow that turns state health spending data into a report. We tested it against published studies and generated reports for Ohio and Michigan.",
+    longDescription:
+      "How closely could an automated analysis reproduce an economist’s findings? I mapped how demographics, coverage and spending feed into a state’s baseline costs. Our team used n8n to run seven stages of Python calculations and reporting. The Gemini API drafted the narrative from the results. In Ohio, our estimate of spending after reform came within 0.5% of the published estimate. Gross savings differed by 20.5%, largely because the two models used different assumptions about administrative costs. We documented those differences in this unpublished University of Michigan course paper, which has not undergone peer review.",
+    tags: ["Python", "n8n", "Gemini API", "Docker", "Policy Analysis"],
+    link: "https://www.linkedin.com/in/austyn-an-nguyen/",
+    sampleLink: "/single-payer-work-sample.pdf",
+    image: "/images/projects/single-payer.svg",
   },
   {
     title: "betBetter",
