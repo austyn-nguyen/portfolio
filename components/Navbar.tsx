@@ -1,8 +1,7 @@
 "use client";
 
-import DecorativeMark from "./DecorativeMark";
-
 import Link from "next/link";
+import Wordmark from "./Wordmark";
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
@@ -69,7 +68,9 @@ export default function Navbar({ page }: NavbarProps) {
       }
     }}>
       <div className="nav-bar">
-        <Link href="/" className="nav-brand" onClick={closeMenu} aria-label="Austyn Nguyen home">austyn<span aria-hidden="true"><DecorativeMark /></span></Link>
+        <Link href="/" className="nav-brand" onClick={closeMenu} aria-label="Austyn Nguyen home">
+          <Wordmark />
+        </Link>
         <div className="nav-desktop">
           {sectionLinks[page].map((link) => <a key={link.id} href={`#${link.id}`} className="nav-link">{link.name}</a>)}
           <span className="nav-divider" aria-hidden="true" />

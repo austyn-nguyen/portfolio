@@ -15,7 +15,7 @@ export default function Contact() {
         <div className="contact-message">
           <h2>Good things start<br />with a <span>hello.</span></h2>
           <p>Have something in mind? A product idea, a new opportunity, or a food spot I need to try—I’d love to hear about it.</p>
-          <a href="mailto:austynan@umich.edu" className="contact-email"><Mail size={20} aria-hidden="true" /><span>austynan@umich.edu</span><ArrowUpRight className="link-arrow" size={20} aria-hidden="true" /></a>
+          <a href="mailto:austynannguyen@gmail.com" className="contact-email"><Mail size={20} aria-hidden="true" /><span>austynannguyen@gmail.com</span><ArrowUpRight className="link-arrow" size={20} aria-hidden="true" /></a>
           <div className="contact-socials">{socials.map((social) => <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer"><social.icon size={18} aria-hidden="true" />{social.label}<ArrowUpRight className="link-arrow" size={13} aria-hidden="true" /></a>)}</div>
         </div>
         <aside className="contact-margin" aria-label="Conversation starters">

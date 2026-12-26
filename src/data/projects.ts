@@ -32,6 +32,20 @@ export const projects: Project[] = [
     outcome: "Launched Help Center page · 125+ test cases · 20 associate testers",
   },
   {
+    title: "betBetter",
+    affiliation: "University of Michigan · EECS 449",
+    date: "Oct 2026 – Dec 2026",
+    description:
+      "A web and mobile app that uses Michigan Lottery data to compare scratch-off games and show how much a jackpot can skew the average payout.",
+    longDescription:
+      "How much of a scratch-off ticket’s expected payout comes from the jackpot? Our team built betBetter so people could compare games and see what the smaller prizes alone contribute. The Michigan Lottery publishes remaining prize counts but doesn’t say how many tickets are still for sale. We used lower-tier prize counts to estimate that missing number. I built the React Native app, redesigned the web dashboard to explain the uncertainty alongside each ranking, and restored the connection to the Lottery’s live data.",
+    tags: ["React Native", "TypeScript", "Jac", "Python", "Data Analysis"],
+    link: "https://www.linkedin.com/in/austyn-an-nguyen/",
+    githubLink: "https://github.com/elihelzberg/betbetter",
+    liveLink: "https://betbetter-lilac.vercel.app/",
+    image: "/images/projects/betbetter.png",
+  },
+  {
     title: "To Drink or Not to Drink",
     affiliation: "Policy & Economic Analysis",
     date: "Feb 2026",
@@ -109,7 +123,7 @@ export const projects: Project[] = [
   },
   {
     title: "Beverage Delivery Robot",
-    affiliation: "University of Michigan",
+    affiliation: "University of Michigan · ENGR 100 850",
     date: "Aug 2024 – Dec 2024",
     description:
       "An autonomous omnidirectional robot and Java simulation designed to serve students in the Duderstadt Library",
@@ -139,18 +153,6 @@ export const projects: Project[] = [
     link: "https://www.linkedin.com/in/austyn-an-nguyen/",
     githubLink: "https://github.com/austyn-nguyen/RO-Crate",
     image: "/images/projects/fair-metadata-standard.png",
-  },
-  {
-    title: "Manduca sexta Feeding Inductions",
-    affiliation: "Howard Community College",
-    date: "Aug 2023 – Dec 2023",
-    description:
-      "An investigation into the dietary flexibility and adaptability of tobacco hornworm larvae across different plant families",
-    longDescription:
-      "Investigated feeding inductions by rearing larvae on non-solanaceous plants from the Fabaceae and Cruciferae families. The study explores the dietary versatility of Manduca sexta to better understand extent of their adaptability when raised on different plant families outside their typical host range.",
-    tags: ["LaTeX", "Biology Research"],
-    link: "https://www.linkedin.com/in/austyn-an-nguyen/",
-    image: "/images/projects/manduca-sexta-research.png",
   },
 ];
 

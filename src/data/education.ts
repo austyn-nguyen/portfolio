@@ -26,20 +26,6 @@ export interface EducationEntry {
 
 export const educationData: EducationEntry[] = [
   {
-    school: "Georgia Institute of Technology",
-    years: "Expected Dec 2028",
-    location: "Atlanta, GA · Online",
-    logo: "/images/education/georgia-tech-logo.png",
-    accentColor: "rgba(179, 163, 105, 0.4)",
-    degrees: [
-      {
-        degree: "Master of Science in Computer Science",
-        years: "Expected Dec 2028",
-        description: "Online program (OMSCS)",
-      },
-    ],
-  },
-  {
     school: "University of Michigan - Ann Arbor",
     years: "Aug 2024 – Aug 2027",
     location: "Ann Arbor, MI",
@@ -53,6 +39,7 @@ export const educationData: EducationEntry[] = [
       {
         degree: "B.S.E. in Computer Science",
         years: "Aug 2024 – Dec 2026",
+        description: "Cum Laude",
       },
     ],
     honors: [
@@ -84,6 +71,20 @@ export const educationData: EducationEntry[] = [
     },
   },
   {
+    school: "Georgia Institute of Technology",
+    years: "Fall 2027 – Expected May 2029",
+    location: "Atlanta, GA · Online",
+    logo: "/images/education/georgia-tech-logo.png",
+    accentColor: "rgba(179, 163, 105, 0.4)",
+    degrees: [
+      {
+        degree: "Master of Science in Computer Science",
+        years: "Fall 2027 – Expected May 2029",
+        description: "Online program (OMSCS)",
+      },
+    ],
+  },
+  {
     school: "Howard Community College",
     degree: "A.A. in Computer Science & General Studies (STEM)",
     years: "May 2021 – May 2024",
@@ -94,12 +95,6 @@ export const educationData: EducationEntry[] = [
       "Frederick K. Schoenbrodt Scholar",
       "Graduated Summa Cum Laude",
       "Phi Theta Kappa Honor Society",
-    ],
-    clubs: [
-      {
-        role: "Undergraduate Researcher (Dr. Gretes)",
-        name: "Feeding Inductions on Manduca Sexta",
-      },
     ],
   },
 ];

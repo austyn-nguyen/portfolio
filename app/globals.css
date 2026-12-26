@@ -457,9 +457,8 @@ a:focus-visible, button:focus-visible {
 }
 .personal-nav { background: var(--nav-background); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
 .nav-bar { max-width: 1440px; margin: auto; padding: 0 32px; height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-.nav-brand { display: inline-flex; align-items: center; gap: 6px; font-size: 30px; font-weight: 700; letter-spacing: -1.5px; }
-.nav-brand span { color: var(--accent); font-size: 35px; transition: transform .3s; }
-.nav-brand:hover span { transform: rotate(45deg); }
+.nav-brand { position: relative; display: inline-flex; align-items: center; font-size: 30px; font-weight: 700; letter-spacing: -1.5px; }
+.nav-underline { position: absolute; top: calc(50% + .59em); left: -3%; width: 106%; color: var(--coral); pointer-events: none; }
 .nav-desktop, .nav-actions { display: flex; align-items: center; gap: 18px; }
 .nav-link { font-size: 15px; font-weight: 500; white-space: nowrap; transition: color .2s; }
 .nav-link:hover { color: var(--accent); }
@@ -956,22 +955,22 @@ html.dark { color-scheme: dark; }
 
 /* Education: pinned, ruled paper with a clipped study-abroad slip. */
 .education-heading > p { max-width: 660px; margin-top: 18px; color: var(--muted); font-size: 17px; line-height: 1.7; }
-.education-spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; gap: 36px 44px; padding: 22px 10px 14px; }
+.education-spread { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; gap: 36px 44px; padding: 22px 10px 14px; }
 .education-entry { --sheet-color: var(--surface); --sheet-tilt: -1deg; position: relative; min-width: 0; padding: 48px 28px 30px 42px; overflow-wrap: break-word; background-color: var(--sheet-color); background-image: linear-gradient(to right, transparent 22px, color-mix(in srgb, var(--coral) 22%, transparent) 22px 23px, transparent 23px), repeating-linear-gradient(to bottom, transparent 0 31px, color-mix(in srgb, var(--foreground) 5%, transparent) 31px 32px); box-shadow: 2px 3px 3px color-mix(in srgb, var(--foreground) 5%, transparent), 7px 14px 20px color-mix(in srgb, var(--foreground) 8%, transparent); transform: rotate(var(--sheet-tilt)); }
-.education-entry:nth-child(2) { --sheet-tilt: 1deg; --sheet-color: color-mix(in srgb, var(--sunshine) 9%, var(--surface)); grid-column: 2; grid-row: 1 / span 2; margin-top: 26px; }
-.education-entry:nth-child(3) { --sheet-tilt: -.6deg; grid-column: 1; grid-row: 2; }
+.education-entry:first-child { --sheet-tilt: 1deg; --sheet-color: color-mix(in srgb, var(--sunshine) 9%, var(--surface)); grid-column: 1; grid-row: 1 / span 2; margin-top: 26px; }
+.education-entry:nth-child(3) { --sheet-tilt: -.6deg; grid-column: 2; grid-row: 2; }
 .education-entry::before { content: ""; position: absolute; right: 0; top: 0; width: 28px; height: 28px; background: linear-gradient(225deg, var(--background) 48%, var(--border) 50%, var(--sheet-color) 57%); pointer-events: none; }
 .education-entry::after { content: ""; position: absolute; bottom: -8px; left: 0; right: 0; height: 9px; background: var(--sheet-color); clip-path: polygon(0 0,100% 0,100% 60%,96% 90%,91% 40%,85% 80%,79% 45%,73% 95%,67% 50%,61% 85%,55% 35%,49% 85%,43% 45%,37% 95%,31% 50%,25% 85%,19% 40%,13% 90%,7% 45%,0 85%); pointer-events: none; }
 .education-entry:focus-within { z-index: 1; }
 .education-pin { position: absolute; top: 12px; left: calc(50% - 10px); width: 20px; height: 20px; border-radius: 50%; background: var(--coral); box-shadow: inset -3px -4px 0 color-mix(in srgb, var(--foreground) 22%, transparent), 3px 5px 3px color-mix(in srgb, var(--foreground) 18%, transparent); transform: rotate(-12deg); pointer-events: none; }
 .education-pin::before { content: ""; position: absolute; top: 4px; left: 5px; width: 6px; height: 4px; border-radius: 50%; background: color-mix(in srgb, var(--surface) 65%, transparent); transform: rotate(-25deg); }
-.education-entry:nth-child(2) .education-pin { background: var(--accent); transform: rotate(14deg); }
+.education-entry:first-child .education-pin { background: var(--accent); transform: rotate(14deg); }
 .education-entry:nth-child(3) .education-pin { background: var(--muted); }
 .education-school { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; gap: 16px; }
 .education-school h3 { font-size: clamp(22px, 2vw, 26px); line-height: 1.25; text-wrap: balance; }
 .education-school-mark { display: flex; align-items: center; justify-content: center; width: 64px; height: 72px; background: #fff; border: 1px solid var(--border); padding: 7px; transform: rotate(-5deg); box-shadow: 2px 3px 0 color-mix(in srgb, var(--foreground) 6%, transparent); }
 .education-school-mark img { width: 50px; height: 58px; object-fit: contain; }
-.education-entry:nth-child(2) .education-school-mark { transform: rotate(5deg); }
+.education-entry:first-child .education-school-mark { transform: rotate(5deg); }
 .education-spread .education-degrees { margin: 24px 0 0; }
 .education-spread .education-degrees li { padding: 18px 0; border-top: 1px dashed var(--border); }
 .education-spread .education-degrees li:last-child { padding-bottom: 0; }
@@ -984,7 +983,7 @@ html.dark { color-scheme: dark; }
 @media (max-width: 899px) {
   .education-spread { grid-template-columns: minmax(0, 1fr); gap: 42px; padding-inline: 4px; }
   .education-entry { transform: none; }
-  .education-entry:nth-child(2), .education-entry:nth-child(3) { grid-column: auto; grid-row: auto; margin-top: 0; }
+  .education-entry:first-child, .education-entry:nth-child(3) { grid-column: auto; grid-row: auto; margin-top: 0; }
 }
 @media (max-width: 479px) {
   .education-spread { padding-inline: 0; }
