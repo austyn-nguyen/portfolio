@@ -3,11 +3,11 @@ import DecorativeMark from "./DecorativeMark";
 import { ArrowUpRight, Check, Cloud, ChartNoAxesCombined, Compass } from "lucide-react";
 
 const current = [
-  { title: "Finding my next team", label: "Career", icon: Compass, description: "Full-time product management recruiting for the Fall 2026 cycle.", note: "Looking ahead", href: "#contact", action: "Let’s connect" },
+  { title: "Finding my next team", label: "Career", icon: Compass, description: "I’m looking for full-time roles in technical product management and forward deployed engineering after graduation in August 2027.", note: "Looking ahead", href: "#contact", action: "Let’s connect" },
   { title: "A little deeper into the cloud", label: "Learning", icon: Cloud, description: "Working toward the AWS Certified Solutions Architect – Associate certification.", note: "In progress" },
   { title: "Getting to know the markets", label: "Learning", icon: ChartNoAxesCombined, description: "Making my way through Bloomberg Market Concepts.", note: "In progress" },
 ];
-const completed = ["Master’s program application", "Electricity Price Hybrid Forecaster (XGBoost / LightGBM)", "Capital One: NLP Feedback Categorization"];
+const completed = ["Master’s program application", "Day-ahead electricity price forecasting", "Capital One: NLP Feedback Categorization"];
 
 export default function Roadmap() {
   return (

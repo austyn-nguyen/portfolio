@@ -34,7 +34,7 @@ export const educationData: EducationEntry[] = [
     degrees: [
       {
         degree: "M.S.E. in Industrial & Operations Engineering",
-        years: "Jan 2027 – Aug 2027",
+        years: "Expected Aug 2027",
       },
       {
         degree: "B.S.E. in Computer Science",

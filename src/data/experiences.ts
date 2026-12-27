@@ -20,78 +20,83 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
-    company: "Capital One",
-    location: "McLean, VA",
-    logo: "/images/organizations/capital-one-logo.jpeg",
-    roles: [
-      {
-        title: "Product Management Intern",
-        date: "June 2026 – Aug 2026",
-        highlight: "Led a Help Center page from design to launch, and coordinated 20 associate testers across 125+ UAT cases for account verification.",
-        description: [
-          "Authored PRDs and technical specifications for Bank Statement modernization, translating system constraints into sprint-ready requirements and OKRs targeting $10M in projected savings and $475K annual OpEx reduction.",
-          "Spearheaded competitive analysis across 6 peer banks (e.g., Wells Fargo, JPMC, Stripe) to design a customer-facing help page for VOD — surfacing UX patterns that shaped go-to-market strategy and feature roadmap prioritization.",
-        ],
-        projects: [
-          {
-            title: "Product Strategy & Execution",
-            bullets: [
-              "Defined UI, data-availability, and API requirements with 2 engineering leads across 2 sprint teams — leading sprint planning and backlog grooming across the SDLC — launching 2 self-service products serving 20M+ customers.",
-              "Conducted 7-method customer research (call listening, 28 customer/associate interviews, competitive analysis across 26 services) — mapping 3 customer journeys and 4 behavioral modes to drive data-driven product decisions.",
-              "Authored a 125+ case test plan and coordinated 20 associate testers for final-stage UAT of the account verification document feature, covering navigation, PDF generation, and edge-case account rules. Managed launch sequencing across 3 legacy teams previously handling approximately 1,000 manual calls per six months.",
-              "Presented product strategy and research findings to VP-level leadership at the monthly Banking \"Brewing Concepts\" forum, and partnered cross-functionally with Legal, Risk, Compliance, and Audit (LRCA) teams to ensure regulatory alignment and mitigate operational risks.",
-            ],
-          },
-        ],
-      },
-    ],
-  },
-  {
     company: "CHEPS",
     location: "Ann Arbor, MI",
     logo: "/images/organizations/cheps-logo.png",
     roles: [
       {
-        title: "Research Assistant, Emergency Department Operations",
-        date: "Jan 2026 – Apr 2026",
-        highlight: "Mapped radiology workflows and analyzed patient data to understand where emergency care gets held up.",
+        title: "Undergraduate Research Assistant, Operation Analytics",
+        date: "Aug 2025 – Dec 2026",
+        highlight: "I worked with Michigan Medicine teams on surgical scheduling, urgent MRI access and cancer care referrals.",
         description: [
-          "Spearheading data-driven interventions for the Reducing Emergency Department Crowding (REDC) team to mitigate systemic patient boarding.",
-          "Investigating imaging delays for post-spinal surgery patients, addressing baseline wait times of 4+ months that drive acute ED surges.",
-          "Conducting ethnographic observations of radiology workflows to map communication gaps between physicians and technicians.",
+          "At the Center for Healthcare Engineering & Patient Safety, I worked with Michigan Medicine’s Chief Transformation Officer to model patient flow, capacity and costs. That work helped prioritize projects in a $50M capital portfolio.",
         ],
         projects: [
           {
-            title: "Healthcare Operations & Clinical Strategy",
+            title: "SimuCore+ · Fall 2026",
             bullets: [
-              "Synthesized ED MRI and patient admission datasets using Python to model \"day-of\" behaviors and identify 2x throughput bottlenecks.",
-              "Analyzed the fiscal and operational impact of 'ED-as-Primary-Access' trends for post-operative surgical complications.",
-              "Uncovered a fundamental lack of consensus on the operational definition of 'STAT' orders across multidisciplinary teams.",
-              "Architected a proposed communication framework to standardize urgency protocols between Neurosurgery and Radiology.",
+              "I wrote Python scripts to compare scheduled and actual operating times for 869 pediatric ear, nose and throat surgeries.",
+              "The team used those comparisons to assess overtime risk and recommend 1–4 additional bookings per day to offset cancellations.",
+            ],
+          },
+          {
+            title: "Reducing Emergency Department Crowding · Winter 2026",
+            bullets: [
+              "On the Reducing Emergency Department Crowding (REDC) team, I analyzed 1,105 spinal surgery cases. Of 119 postoperative emergency visits, 70 involved an MRI.",
+              "Surgeons sometimes needed scans within 48 hours. Outpatient appointments could take up to six weeks.",
+              "Our findings helped the team assess a 48-hour outpatient MRI option for patients who could safely avoid an emergency visit.",
+              "In pediatric neurology, I analyzed urgent and routine appointment availability and worked on simulation code to estimate how long it would take to clear the backlog with different numbers of weekly slots.",
+            ],
+          },
+          {
+            title: "Enhancing Cancer Center Operations · Fall 2025",
+            bullets: [
+              "I mapped breast cancer referrals with the Enhancing Cancer Center Operations (ECCO) team to understand where patients lost time between diagnosis and their first visit.",
+              "At Rogel Cancer Center, a missed call could delay a patient’s first consultation. We proposed reserving a slot after an unanswered call so patients could confirm or reschedule.",
+              "We proposed tracking calls before booking, callbacks before the first visit and call duration to see whether the change would save staff time.",
+              "At Brighton Center for Specialty Care, I shadowed nurses and mapped how they checked medication orders. Our team found that 177 of 545 orders needed more work before nurses could act on them.",
             ],
           },
         ],
-      },
+      }
+    ]
+  },
+  {
+    company: "Capital One",
+    location: "McLean, VA",
+    logo: "/images/organizations/capital-one-logo.jpeg",
+    roles: [
       {
-        title: "Research Assistant, Cancer Center Operations",
-        date: "Aug 2025 – Dec 2025",
-        highlight: "Traced patient journeys and referral workflows to find friction in cancer care.",
+        title: "Intern, Retail Bank Product",
+        date: "Jun 2026 – Aug 2026",
+        highlight: "I helped launch two self-service products for more than 20 million customers and built a classifier that cut a monthly review from hours to minutes.",
         description: [
-          "Spearheading cross-functional operational improvements for the Enhancing Cancer Center Operations (ECCO) team to improve patient throughput.",
+          "I defined interface, data and API requirements with four engineering leads and led sprint planning for two teams."
         ],
         projects: [
           {
-            title: "Product Strategy & Systems Design",
+            title: "Account verification",
             bullets: [
-              "Developed complex flowcharts to map clinical patient journeys, identifying critical friction points in the referral lifecycle.",
-              "Engineered an interactive restructured org-chart proposal using code-based visualization to improve communication velocity.",
-              "Leveraged Excel PivotTables and advanced data modeling to synthesize breast cancer referral datasets.",
-              "Designed a phone tag intervention strategy, utilizing data-driven spreadsheets to quantify and reduce patient outreach delays.",
-            ],
+              "I led the Help Center page from design to launch and coordinated 20 associate testers across 125 verification scenarios. I presented the results to directors to clear the feature for launch across three teams.",
+              "After launch, 1,000 users per day clicked through to the verification of deposit (VOD) product."
+            ]
           },
-        ],
-      },
-    ],
+          {
+            title: "Bank statement redesign",
+            bullets: [
+              "I interviewed 28 customers and associates, reviewed support calls and compared 26 services. We used three customer journeys and four behavior patterns to shape the redesign.",
+              "I scoped a statement summary with engineers and wrote product requirements, technical specifications and goals targeting $10M in savings and $475K in annual operating cost reductions."
+            ]
+          },
+          {
+            title: "Customer feedback automation",
+            bullets: [
+              "I built a two-stage Python classifier to sort 472 customer comments. It cut a senior manager’s monthly review from 6–7 hours to minutes."
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     company: "Kite & Key Partners",
@@ -110,7 +115,7 @@ export const experiences: Experience[] = [
           {
             title: "Agentic AI Workflow for Economic Impact Analysis",
             bullets: [
-              "Helped build a seven-stage workflow using Python and n8n for analysis and the Gemini API for report drafting.",
+              "I helped build a seven-stage Python and n8n workflow using retrieval-augmented generation and the Gemini API. We cut report turnaround from weeks to hours.",
               "Co-authored a course paper documenting the four-state audit. Of 496 baseline inputs, 261 were verified directly against published studies.",
               "Compared Ohio results with a published study. Net spending was within 0.5% of its estimate, while gross savings differed by 20.5% due to different assumptions about administrative costs.",
             ],
@@ -125,26 +130,23 @@ export const experiences: Experience[] = [
     logo: "/images/organizations/electricfish-logo.jpeg",
     roles: [
       {
-        title: "Product Management Intern",
+        title: "Project Manager, ML & Energy Analytics",
         date: "Aug 2025 – Dec 2025",
-        highlight: "Turned five years of energy market data into insights for battery deployment and procurement.",
+        highlight: "I worked on day-ahead electricity price forecasts for 10 California cities to help ElectricFish set EV charging rates.",
         description: [
-          "Informing strategic procurement and reducing energy risk exposure through large-scale market analysis.",
-          "Modelled temporal and locational energy loss patterns to optimize battery deployment strategies.",
+          "I analyzed five years of energy market data to identify cost drivers and coordinated weekly engineering sprints in Jira."
         ],
         projects: [
           {
-            title: "Market Intelligence & Agile Ops",
+            title: "Forecasting and validation",
             bullets: [
-              "Analyzed 5 years of ERCOT/CAISO market data to isolate 7+ key cost drivers.",
-              "Orchestrated 1-week team sprints and managed Jira dashboards to ensure 100% adherence to project timelines.",
-              "Directed task delegation and facilitated sprint planning and retrospectives to optimize team velocity.",
-              "Collaborated with mentors to align technical project milestones with company-wide energy market objectives.",
-            ],
-          },
-        ],
-      },
-    ],
+              "We combined LightGBM, NGBoost and XGBoost in Azure ML Studio to model price spikes, uncertainty and baseline prices.",
+              "I tested forecasts on three years of California grid data, holding out the final 20% to check how well the model handled future prices."
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     company: "The Chemours Company",
@@ -152,52 +154,23 @@ export const experiences: Experience[] = [
     logo: "/images/organizations/chemours-logo.jpg",
     roles: [
       {
-        title: "Business Intelligence Intern",
+        title: "Intern, Data & Visualization Analytics",
         date: "May 2025 – Aug 2025",
-        highlight: "Reduced dashboard size by 25% and connected business intelligence workflows with version control.",
+        highlight: "I cut the time it took to refresh equipment reliability dashboards from five minutes to one across 30+ manufacturing sites.",
         description: [
-          "Modernizing data infrastructure through SQL-based transformations and Power Query migration.",
-          "Establishing robust version control and standardized methodologies for cross-functional analyst teams.",
+          "Moving transformations to SQL and Power Query also reduced file size by 25%, from 400 MB to 300 MB."
         ],
         projects: [
           {
-            title: "BI Product Development",
+            title: "Trade analytics and version control",
             bullets: [
-              "Reduced dashboard size by 25% (400GB to <300GB) via optimized data modeling.",
-              "Developed SQL-backed Power BI dashboards for real-time visibility into S&P global trade data.",
-              "Automated equipment MTBF estimation using custom DAX formulas to enable proactive reliability engineering.",
-              "Established Power BI–Git DevOps integration for a team of 10+ analysts.",
-            ],
-          },
-        ],
-      },
-    ],
-  },
-  {
-    company: "Michigan Medicine: Watson Lab",
-    location: "Ann Arbor, MI",
-    logo: "/images/organizations/michigan-medicine-logo.jpeg",
-    roles: [
-      {
-        title: "Data Engineer",
-        date: "Jan 2025 – May 2025",
-        highlight: "Built tools to organize 4 TB of neurological recordings and make research data easier to work with.",
-        description: [
-          "Architecting high-performance data pipelines for large-scale neurological research datasets.",
-          "Correlating physiological metrics with clinical events through advanced API integration.",
-        ],
-        projects: [
-          {
-            title: "Neuro-Data Engineering",
-            bullets: [
-              "Engineered automated shell scripts to categorize and index 4TB of neuro recordings.",
-              "Developed MatLab scripts via Spike2 API to parse 2TB of spike data.",
-              "Increased data retrieval speed and accessibility for primary research investigators through automated indexing.",
-            ],
-          },
-        ],
-      },
-    ],
+              "I modeled OneLake trade data in DAX and defined KPIs with stakeholders. Our 12-person team delivered eight Power BI dashboards to track imports and exports in real time.",
+              "I connected Power BI to Git in DevOps, documented the workflow and trained six teammates to track changes to shared dashboards."
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     company: "NIST",
@@ -205,7 +178,7 @@ export const experiences: Experience[] = [
     logo: "/images/organizations/nist-logo.png",
     roles: [
       {
-        title: "Software Engineer Intern",
+        title: "Intern, Research Software Engineering",
         date: "May 2024 – Aug 2024",
         highlight: "Worked on automation for 500+ GB of simulation data and more portable research metadata.",
         description: [
@@ -231,7 +204,7 @@ export const experiences: Experience[] = [
     logo: "/images/organizations/umbc-logo.png",
     roles: [
       {
-        title: "HCI Researcher",
+        title: "Student Researcher, Human-Computer Interaction",
         date: "June 2023 – Aug 2024",
         highlight: "Brought together insights from 1,300+ research papers on patient-facing AI and haptic therapy.",
         description: [

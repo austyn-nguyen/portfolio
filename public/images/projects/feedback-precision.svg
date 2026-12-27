@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+  <title id="title">Classification precision rose from 67.2% to 86.4% across 472 comments.</title>
+  <rect width="720" height="400" rx="18" fill="#172e50"/>
+  <g fill="#fffaf0" font-family="Arial, sans-serif">
+    <text x="40" y="54" fill="#a6dfef" letter-spacing="3" font-size="20">CAPITAL ONE  /  472 COMMENTS</text>
+    <text x="38" y="119" font-size="49" font-family="Georgia, serif">Classification precision</text>
+    <g font-size="25"><text x="40" y="186">Baseline</text><text x="40" y="283">Two-stage classifier</text></g>
+    <g text-anchor="end" font-size="28" font-weight="bold"><text x="680" y="186">67.2%</text><text x="680" y="283">86.4%</text></g>
+    <path d="M40 213H680 M40 310H680" stroke="#365475" stroke-width="21"/>
+    <path d="M40 213H470.08" stroke="#abdcef" stroke-width="21"/>
+    <path d="M40 310H592.96" stroke="#ffc77a" stroke-width="21"/>
+    <text x="40" y="368" font-size="23">19.2 percentage points higher precision</text>
+  </g>
+</svg>

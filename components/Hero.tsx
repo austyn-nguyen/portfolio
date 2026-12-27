@@ -10,7 +10,7 @@ export default function Hero() {
         <div className="hero-copy">
           <h1>Hi, I’m<br /><span className="hero-name">Austyn<span className="hero-period">.</span></span></h1>
           <p className="hero-intro">A technical mind.<br />A <span className="hero-highlight">people-first</span> heart.</p>
-          <p className="hero-description">I study Computer Science at Michigan and bring a love of building, problem-solving, and understanding people to product management.</p>
+          <p className="hero-description">I’m a Michigan engineering master’s student. I work with people to build software that makes everyday tasks easier, from verifying a bank account to scheduling surgery.</p>
           <div className="hero-actions">
             <a href="#projects" className="hero-button hero-button-primary">Explore my work <ArrowUpRight className="link-arrow" size={20} aria-hidden="true" /></a>
             <a href="/Austyn_Nguyen_Resume.pdf" download className="hero-button hero-button-secondary">My résumé <Download className="download-icon" size={17} aria-hidden="true" /></a>
