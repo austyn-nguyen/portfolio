@@ -10,7 +10,7 @@ export const performances: Performance[] = [
   {
     title: "Undergraduate Viola Recital",
     programNote: "Undergraduate recital",
-    videoId: "gvL7IxKSApo",
+    videoId: "qbpOcPd4KOA",
     description:
       "My undergraduate viola recital was the high point of my musical journey, bringing together years of work and growth as a violist.",
   },
