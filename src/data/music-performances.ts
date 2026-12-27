@@ -12,7 +12,7 @@ export const performances: Performance[] = [
     programNote: "Undergraduate recital",
     videoId: "qbpOcPd4KOA",
     description:
-      "My undergraduate viola recital was the high point of my musical journey, bringing together years of work and growth as a violist.",
+      "On December 5, 2026, I gave my undergraduate viola recital at The First Congregational Church of Ann Arbor. Pianist Nate Miller opened with Bach and accompanied me throughout the main program. For a surprise encore, my friend Tai Karir joined me on piano for a duet from Cinema Paradiso.",
   },
   {
     title: "High School Senior Recital",
